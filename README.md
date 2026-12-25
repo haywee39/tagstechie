@@ -2,7 +2,7 @@
 
 Welcome to the source code repository for my personal web portfolio. This is a high-performance, single-page application built completely from scratch to showcase my digital engineering projects, technical skill sets, and professional experience.
 
-Live Demo: *(Insert your GitHub Pages or deployment link here)*
+
 
 ## 🛠️ Architecture & Tech Stack
 
