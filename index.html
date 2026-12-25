@@ -39,8 +39,8 @@
                     <li><a href="#contact">Contact</a></li> 
                     
                 <div class="repo">
-                    <a href="https://github.com/haywee39"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/ayodipupo-oke-8b2346118/"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/haywee39" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ayodipupo-oke-8b2346118/" target="_blank"><i class="fab fa-linkedin"></i></a>
                 </div>
                 </ul>
 
@@ -69,7 +69,7 @@
 
                             <div class="buttons">
                             <a href="#" class="btn primary">Live Demo</a>
-                            <a href="#" class="btn secondary">GitHub</a>
+                            <a href="https://github.com/haywee39" target="_blank" class="btn secondary">GitHub</a>
                             </div>
 
                             <div class="stats">
@@ -172,11 +172,11 @@
                   <br>
                     <ul>
                         <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="400"><span class="terminal-check">></span> Computer Scientist</li>
-                        <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="600"><span class="terminal-check">></span> Fullstack Web Developer</li>
+                        <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="600"><span class="terminal-check">></span> Web Developement</li>
                         <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="800"><span class="terminal-check">></span> IT Specialist & Support</li>
                         <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="1000"><span class="terminal-check">></span>Application Support</li>
                         <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="1200"><span class="terminal-check">></span> Network Engineer</li>
-                        <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="1400"><span class="terminal-check">></span> Tech Enthusiast</li>
+                        <li data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="1400"><span class="terminal-check">></span> Customer Service Support</li>
                     </ul>
 
                     <div class="award-highlight" data-aos="slide-right" data-aos-mirror="true" data-aos-once="false" data-aos-delay="200">
@@ -541,10 +541,10 @@
                     <div class="card" id="card">
                         <div class="card-content">
                             <h2>Get in Touch</h2>
-                            <p>Available for freelance contracts, full-stack application development architectures, and creative UI engineering.</p>
+                            <p>Available for freelance, remote, on-site, hybrid, internship roles- including web development & maintenance, IT & application support,  and customer service support etc.</p>
                             
                             <div class="contact-info">
-                                <div class="info-item"><div class="icon"><i class="fas fa-phone fa-1x"></i></div> <p>+234 905 691 0840</p></div>
+                                <div class="info-item"><div class="icon"><i class="fas fa-phone fa-1x"></i></div> <p>+234-905-691-0840</p></div>
                                 <div class="info-item"><div class="icon"><i class="fas fa-envelope fa-1x"></i></div> <p>haywee39@gmail.com</p></div>
                                 <div class="info-item"><div class="icon"><i class="fas fa-location fa-1x"></i></div> <p>Lagos, Nigeria</p></div>
                             </div>
@@ -557,30 +557,36 @@
                     <div class="portal-line" id="line"></div>
 
                     <div class="form-box" id="formBox">
+                    <form action="https://api.web3forms.com/submit" method="POST">    
                         <div class="form">
                             <div class="code-line" id="typing"></div>
+
+                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                            <input type="hidden" name="redirect" value="[https://haywee39.github.io/tagstechie/thank-you.html](https://haywee39.github.io/tagstechie/thank-you.html)">
+                            <input type="checkbox" name="botcheck" style="display: none;">
                             
                             <div class="field" style="transform: translateX(-30px);">
-                                <input type="text" placeholder="Your Name" required>
+                                <input id="name" name="name" type="text" placeholder="Your Name" required>
                             </div>
 
                             <div class="field" style="transform: translateX(30px);">
-                                <input type="email" placeholder="Your Email" required>
+                                <input id="email" name="email" type="email" placeholder="Your Email" required>
                             </div>
 
                             <div class="field" style="transform: translateX(-30px);">
-                                <input type="text" placeholder="Subject">
+                                <input type="text" name="subject" placeholder="Subject">
                             </div>
 
                             <div class="field" style="transform: translateY(20px);">
-                                <textarea placeholder="Your Message" required></textarea>
+                                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
                             </div>
 
                             <div class="field" style="transform: translateY(15px);">
-                                <button class="submit">Send Message</button>
+                                <button type="submit" class="submit">Send Message</button>
                             </div>
 
                         </div>
+                    </form>    
                     </div>
                 </div>
   
